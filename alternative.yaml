@@ -10,6 +10,7 @@ payload:
   - DOMAIN-SUFFIX,pi.ai
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,chatgpt.site
 
   # Google Services
   # - DOMAIN-KEYWORD,googleapis # Catches googleapis.com, googleapis.cn, etc.
