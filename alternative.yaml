@@ -1,32 +1,4 @@
 payload:
-  # AI Services
-  - DOMAIN-SUFFIX,ai.com
-  - DOMAIN-SUFFIX,character.ai
-  - DOMAIN-SUFFIX,chatgpt.com
-  - DOMAIN-SUFFIX,claude.ai
-  - DOMAIN-SUFFIX,claude.com
-  - DOMAIN-SUFFIX,grok.com
-  - DOMAIN-SUFFIX,perplexity.ai
-  - DOMAIN-SUFFIX,pi.ai
-  - DOMAIN-SUFFIX,poe.com
-  - DOMAIN-SUFFIX,x.ai
-  - DOMAIN-SUFFIX,chatgpt.site
-
-  # Google Services
-  # - DOMAIN-KEYWORD,googleapis # Catches googleapis.com, googleapis.cn, etc.
-  # - DOMAIN-KEYWORD,googleusercontent
-  # - DOMAIN-KEYWORD,googlevideo
-  # - DOMAIN-KEYWORD,gstatic
+  # Sites that block the VPS exit IP (107.172.219.136)
   - DOMAIN-SUFFIX,scholar.google.com
-  - DOMAIN-SUFFIX,gemini.google.com
-  - DOMAIN-SUFFIX,aistudio.google.com
-  - DOMAIN-SUFFIX,ai.google.dev
-  # - DOMAIN-SUFFIX,xn--ngstr-lra8j.com # xn--ngstr-lra8j.com -> ångströ.com 
-
-  # Other Domains that Actively Block Data Centers
-  - DOMAIN-SUFFIX,reddit.com
-  - DOMAIN-SUFFIX,grindr.com
-  - DOMAIN-SUFFIX,discord.com
-  - DOMAIN-SUFFIX,tinder.com
-  - DOMAIN-SUFFIX,okcupid.com
-  - DOMAIN-SUFFIX,match.com
+  - DOMAIN-SUFFIX,scholar.googleusercontent.com
